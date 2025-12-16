@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploaded files
+uploads/
+
+# Flask cache
+instance/
+*.db
+*.sqlite3
+
+# Python cache
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Videos and generated results
+*.mp4
+*.avi
+result_*
